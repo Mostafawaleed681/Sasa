@@ -1,0 +1,6 @@
+{
+  "name": "القرآن الكريم",
+  "description": "تطبيق لقراءة القرآن الكريم بالخط العثماني مع التفسير الميسر والتلاوة الصوتية والحفظ والمحفوظات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
